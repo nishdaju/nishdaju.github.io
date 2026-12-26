@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<script src="../config.js"></script><script src="../arcade.js" data-game="khatarnak-kanchha"></script>
+<title>Khatarnak Kanchha · खतरनाक काञ्छा</title>
+<meta name="description" content="Khatarnak Kanchha, a retro pixel-art arcade platformer about climbing eight real mountains of Nepal, from Imja Tse to Sagarmatha (Everest). Grab the flag, dodge yaks, yetis, icicles, crumbling snow and avalanches, and reach the chorten on the summit. Plays with a keyboard or touch buttons.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Silkscreen&family=Yatra+One&display=swap">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:#c3142e;color:#fff;font:16px/1.4 "Yatra One",Georgia,serif;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:12px 16px;overflow:hidden;touch-action:manipulation;-webkit-user-select:none;user-select:none;
+ background-image:linear-gradient(#1f3c94 0 0),linear-gradient(#1f3c94 0 0);background-size:100% 8px;background-position:top,bottom;background-repeat:no-repeat}
+.cab{background:#1f3c94;padding:12px;border-radius:14px;border:3px solid #1d1426;box-shadow:inset 0 0 0 3px #4467cf,0 10px 0 #7d0c20}
+canvas{display:block;width:min(100vw - 62px,(100vh - 128px)*4/3,1280px);aspect-ratio:4/3;background:#1d1426;border-radius:6px;image-rendering:pixelated;cursor:pointer}
+.bar{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;justify-content:center;margin:8px 0 0}
+kbd{font:14px Silkscreen,monospace;background:#fff;color:#1d1426;border-radius:4px;padding:2px 7px;box-shadow:0 3px 0 #1d1426;margin-right:5px}
+button{font:16px "Yatra One",Georgia,serif;color:#1d1426;background:#ffc93c;border:0;border-radius:8px;min-height:44px;padding:4px 16px;box-shadow:0 4px 0 #1d1426;cursor:pointer;touch-action:none}
+button:active,button.on{transform:translateY(3px);box-shadow:0 1px 0 #1d1426}
+button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.pads{display:none}[hidden]{display:none!important}
+@media(max-width:760px){.keys span:nth-child(n+4){display:none}}
+@media(pointer:coarse){
+ .keys{display:none}
+ .pads{display:flex;justify-content:space-between;align-items:flex-end;width:min(100%,760px);gap:12px}
+ .move{display:grid;grid-template-columns:repeat(3,56px);grid-template-rows:56px 56px;gap:6px}
+ .move [data-k=u]{grid-area:1/2}.move [data-k=l]{grid-area:2/1}.move [data-k=d]{grid-area:2/2}.move [data-k=r]{grid-area:2/3}
+ .move button{padding:0;font-size:22px;background:#fff}
+ .act{display:flex;flex-wrap:wrap-reverse;gap:10px;justify-content:flex-end;max-width:180px}.act button{min-width:78px;min-height:56px}.act [data-k=jump]{min-height:78px;border-radius:40px}
+ canvas{width:min(100vw - 62px,(100vh - 300px)*4/3)}
+}
+@media(pointer:coarse) and (orientation:landscape) and (max-height:520px){
+ body{padding:4px;gap:0}.cab{padding:4px}.bar{position:fixed;top:12px;right:10px;flex-direction:column;margin:0}
+ canvas{width:min(100vw - 390px,(100vh - 24px)*4/3)}
+ .pads{position:fixed;bottom:14px;left:10px;right:10px;width:auto;pointer-events:none}.pads button{pointer-events:auto}.act{max-width:170px}}
+</style></head><body>
+<div class="cab"><canvas id="game" width="960" height="720" role="img" aria-label="Khatarnak Kanchha, a mountain climbing arcade game"></canvas></div>
+<div class="pads"><div class="move"><button data-k="u" aria-label="Up">▲</button><button data-k="l" aria-label="Left">◀</button><button data-k="d" aria-label="Down">▼</button><button data-k="r" aria-label="Right">▶</button></div>
+<div class="act"><button data-k="jump">Jump</button><button data-k="axe" id="axe" hidden>Axe</button><button data-k="motor" id="motor" hidden>Fly</button></div></div>
+<div class="bar"><div class="bar keys" style="margin:0"><span><kbd>Arrows</kbd>move, climb</span><span><kbd>Space</kbd>jump</span><span><kbd>X</kbd>axe</span><span><kbd>C</kbd>fly</span><span><kbd>Down</kbd>duck, brace</span></div>
+<button id="pause">Pause</button><button id="mute">Sound off</button></div>
+<script src="levels.js"></script><script src="sim.js"></script><script src="art.js"></script><script src="sound.js"></script><script src="main.js"></script>
+</body></html>

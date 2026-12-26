@@ -1,0 +1,10 @@
+Crowd cheering and background: "Free Crowd Cheering Sounds" by Gregor Quendel, www.gregorquendel.com
+  https://opengameart.org/content/free-crowd-cheering-sounds
+  Licence: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/  (cut, faded and levelled for this game)
+Applause: "Applause in a large hall or church", CC0
+  https://opengameart.org/content/applause-in-a-large-hall-or-church
+"Ohhh" reaction: "Ohhh ahhh" by starlite (PDSounds), public domain
+  https://commons.wikimedia.org/wiki/File:Ohhh_ahhh.ogg
+Keep the Gregor Quendel credit if you share the game.
+
+Commentary voice: made with Kokoro-82M (Apache 2.0), https://huggingface.co/hexgrad/Kokoro-82M

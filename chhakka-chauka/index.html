@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script src="../config.js"></script><script src="../arcade.js" data-game="chhakka-chauka"></script>
+<title>Chhakka Chauka · छक्का चौका</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="A 3D Nepali cricket league game for one player. Pick one of eight joke teams, bat and bowl with timing, and play 5, 10 or 20 over matches or a full league with playoffs.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="c" aria-label="Cricket ground"></canvas>
+
+<div id="hud" hidden>
+  <div id="topL"><div id="say" role="status" aria-live="polite"></div></div>
+  <div id="topR"><button id="bSnd" class="ico" aria-label="Sound"></button><button id="bCard" class="ico" aria-label="Scorecard"></button><button id="bPause" class="ico" aria-label="Pause"></button></div>
+  <div id="radarBox"><canvas id="radar" width="260" height="260"></canvas><span id="radarT"></span></div>
+  <div id="speed"></div>
+  <div id="splash"></div>
+  <div id="timing" hidden><div id="tBar"><i></i><b></b></div><span></span></div>
+  <div id="meter" hidden><div id="mBar"><i></i><b></b></div><span></span></div>
+  <button id="bRun" hidden></button>
+  <div id="ctl"></div>
+  <div id="bug"></div>
+</div>
+
+<div id="scr" class="scr"></div>
+<div id="dlg" class="dlg" hidden></div>
+
+<script src="three.min.js"></script>
+<script src="data.js"></script>
+<script src="sim.js"></script>
+<script src="human.js"></script>
+<script src="lands.js"></script>
+<script src="stadium.js"></script>
+<script src="crowd.js"></script>
+<script src="audio.js"></script>
+<script src="taklu.js"></script>
+<script src="game.js"></script>
+<script src="ui.js"></script>
+</body>
+</html>

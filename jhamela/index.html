@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script src="../config.js"></script><script src="../arcade.js" data-game="jhamela"></script>
+<title>Jhamela · झमेला</title>
+<meta name="description" content="A funny third-person 3D open-world game across a connected Nepal. Twenty towns from Dhangadhi and Rara to Kathmandu and Taplejung are joined by highways; walk, ride motorbikes, taxis, trucks and buses, do 100 side quests and jobs for rupees, buy vehicles and shops, chat with locals, play cricket, dodge cows and escape the police. Easy mode, keyboard, mouse and touch controls.">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@500;700;800&family=Yatra+One&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="cv" aria-label="Game view"></canvas><canvas id="ov"></canvas>
+<div id="nogl" hidden>This game draws in 3D and needs WebGL. Please turn on hardware acceleration in your browser, then reload.</div>
+<div id="touch"><div id="stick"><div id="nub"></div></div><div id="tb"><button data-k="h">Horn</button><button data-k="e">Get in / out</button><button data-k=" ">Jump / brake</button><button data-k="shift">Run</button></div></div>
+<div id="hud" hidden>
+  <div id="tl"><div id="place"></div><div id="obj" hidden></div></div>
+  <div id="tr"><div id="cash"></div><canvas id="stars" width="260" height="52"></canvas><div id="bust" hidden><div></div></div><div id="clock"></div></div>
+  <div id="tools"><button id="bQuest">Quests</button><button id="bMap">Map</button><button id="bRadio">Radio</button><button id="bPause">Pause</button></div>
+  <canvas id="mini" width="344" height="344" title="Open the map"></canvas>
+  <div id="br"><div id="vbox"><div id="kmh"><b>0</b> km/h</div><span id="vname"></span><div class="bar" id="vbar"><div></div></div></div><span>Dignity</span><div class="bar" id="dbar"><div></div></div></div>
+  <div id="low"><div id="prompt"></div><div id="talk" hidden aria-live="polite"><canvas width="140" height="140"></canvas><div><b></b><p></p><div id="choices" hidden></div></div></div></div>
+  <div id="toast" aria-live="polite"></div>
+</div>
+<div id="fade"></div>
+<section id="title"><div id="card">
+  <h1>Jhamela <span>झमेला</span></h1>
+  <p><b>Games by NishDaju</b></p>
+  <p>You are Phatphate Kancha: one motorbike, Rs 200 and a whole country to annoy. Where do you start?</p>
+  <svg id="nep" viewBox="-6 -4 990 566" role="group" aria-label="Map of Nepal"></svg>
+  <h2 id="cname"></h2><p id="cblurb"></p><p id="cprog"></p>
+  <div class="row"><button class="btn" id="go">Start here</button></div>
+</div></section>
+<div class="panel" id="mapP" hidden><div class="sheet"><div class="row"><h2 id="mapT">Map</h2><button class="tab" id="tabC">This town</button><button class="tab" id="tabN">All Nepal</button></div><canvas id="cmap"></canvas><div class="row"><span id="mapHint"></span><button class="btn" id="mapMission" hidden>To my mission</button><button class="btn red" id="mapX">Close</button></div></div></div>
+<div class="panel" id="listP" hidden><div class="sheet"><h2 id="listT"></h2><p id="listN"></p><div id="rows"></div><div class="row"><button class="btn red" id="listX">Close</button></div></div></div>
+<div class="panel" id="pauseP" hidden><div class="sheet"><h2>Tea break</h2><div id="keys"></div><p id="stat"></p><div class="row"><button class="btn" id="resume">Back to trouble</button><button class="btn alt" id="easy"></button><button class="btn alt" id="snd"></button><button class="btn red" id="quitM" hidden>Quit this job</button></div></div></div>
+<div class="panel" id="billP" hidden><div id="bill"><h2></h2><p></p><ul></ul><button class="btn red" id="pay"></button></div></div>
+<script src="three.min.js"></script>
+<script src="data.js"></script>
+<script src="quests.js"></script>
+<script src="world.js"></script>
+<script src="sim.js"></script>
+<script src="gfx.js"></script>
+<script src="sound.js"></script>
+<script src="update.js"></script>
+<script src="interact.js"></script>
+<script src="jobs.js"></script>
+<script src="ui.js"></script>
+</body>
+</html>
