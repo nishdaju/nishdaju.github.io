@@ -12,9 +12,9 @@ header{background:var(--red);color:#fff}
 .top{min-height:52px;display:flex;justify-content:flex-end;align-items:center}
 #who{margin:0;font-weight:600}
 .mast{padding-top:14px;padding-bottom:34px}
-h1{font:400 clamp(26px,4vw,38px)/1.2 Yatra,serif;margin:0}
+h1{font:400 clamp(38px,6vw,64px)/1.15 Yatra,serif;margin:0}
 h1 span{display:block;font-size:clamp(60px,12vw,132px);line-height:1.12;color:#fff}
-.mast p{margin:8px 0 0;font-size:20px}
+.mast p{margin:10px 0 0;font-size:24px;font-weight:600}
 /* dhaka cloth band */
 .dhaka{height:40px;background-color:var(--ink);background-size:40px 40px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath d='M20 4 36 20 20 36 4 20z' fill='%23ffb81c'/%3E%3Cpath d='M20 11 29 20 20 29 11 20z' fill='%23c8102e'/%3E%3Cpath d='M20 16 24 20 20 24 16 20z' fill='%23fff'/%3E%3Cpath d='M0 0h8L0 8zM40 0v8l-8-8zM0 40v-8l8 8zM40 40h-8l8-8z' fill='%23fff'/%3E%3C/svg%3E")}
 h2{font:400 34px/1.2 Yatra,serif;margin:0 0 12px}
